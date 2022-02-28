@@ -5,3 +5,5 @@ bin/svr/svr
 *.prof
 *.odat
 _test
+config.bat
+node_modules
